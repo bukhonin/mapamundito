@@ -1,0 +1,20 @@
+name: "Corrección"
+description: "Encontraste un error en un documental o en el sitio"
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "Documental o página (enlace)"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Qué está mal y cuál es el dato correcto"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Fuente que lo confirma (enlace, libro, documento)"

@@ -1,0 +1,20 @@
+name: "Historia o tema"
+description: "Comparte un recuerdo o propón un lugar"
+labels: ["story"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "Lugar o tema"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Tu historia o propuesta"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "¿Podemos mencionarte? ¿Cómo firmarte?"

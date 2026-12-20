@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bukhonin.github.io/mapamundito/sitemap.xml

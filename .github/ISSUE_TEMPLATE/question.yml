@@ -1,0 +1,20 @@
+name: "Pregunta"
+description: "Haz una pregunta al autor"
+labels: ["question"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "Documental o página"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Tu pregunta"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Lo que ya encontraste (opcional)"
